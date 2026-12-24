@@ -85,14 +85,14 @@ sfida di progettare sistemi intelligenti per la risoluzione di problemi reali.
 
   \cventry
     {Project work · Enterprise Platforms and DevOps M, Università di Bologna}
-    {Scheduler Kubernetes resource-aware}
+    {EP Smart Placement}
     {}
     {2026 (In corso)}
     {
       \begin{cvitems}
-        \item {Sviluppo di uno \textbf{scheduler Kubernetes personalizzato} in Python che assegna ogni pod al nodo a latenza minore tra quelli con CPU, memoria e slot sufficienti.}
-        \item {Misura della latenza dei nodi in tempo reale, binding tramite API Kubernetes e motivazione di ogni decisione con eventi \textit{Scheduled}/\textit{FailedScheduling}.}
-        \item {In corso l'estensione allo \textbf{smart placement e alla sostituzione} di servizi su nodi edge in movimento (robot umanoidi tra postazioni di lavoro).}
+        \item {Project work sulla scelta della variante di un servizio (skill) da eseguire su un \textbf{nodo Kubernetes a risorse limitate} a bordo di robot umanoidi che si spostano tra postazioni di produzione, e sulla sua \textbf{sostituzione rapida}.}
+        \item {Tre esperimenti esplorativi su kind (tempi di sostituzione dei pod, caching delle immagini, limiti di risorse): sostituzione da circa 33 s a circa 2 s facendo terminare il pod al segnale di stop (misure singole).}
+        \item {In corso: simulatore in Go di skill e catalogo con selezione best-fit della variante.}
       \end{cvitems}
     }
 

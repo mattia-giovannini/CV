@@ -85,14 +85,14 @@ intelligent systems to solve real-world problems.
 
   \cventry
     {Project work · Enterprise Platforms and DevOps M, University of Bologna}
-    {Resource-Aware Kubernetes Scheduler}
+    {EP Smart Placement}
     {}
     {2026 (Ongoing)}
     {
       \begin{cvitems}
-        \item {Built a \textbf{custom Kubernetes scheduler} in Python that places each pod on the lowest-latency node with enough free CPU, memory and pod capacity.}
-        \item {Measures node latency live, binds pods through the Kubernetes API and explains every decision with \textit{Scheduled}/\textit{FailedScheduling} events.}
-        \item {Now extending it to \textbf{smart placement and replacement} of services on mobile edge nodes (humanoid robots moving between workstations).}
+        \item {Project work on choosing which variant of a service (skill) to run on a \textbf{resource-constrained Kubernetes node} carried by humanoid robots moving between production stations, and on \textbf{replacing it quickly}.}
+        \item {Three exploratory experiments on kind (pod replacement times, image caching, resource limits): replacement time cut from about 33 s to about 2 s by letting the pod terminate on the stop signal (single measurements).}
+        \item {In progress: Go simulator of skills and catalogue with best-fit variant selection.}
       \end{cvitems}
     }
 
